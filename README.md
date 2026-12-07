@@ -10,7 +10,7 @@
       </td>
       <td width="58%" align="center">
         <img
-          src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3400&pause=800&color=7AA2F7&center=true&vCenter=true&width=540&lines=Building+apps%2C+game+mods+%26+CLI+tools.;Automating+Android+ADB+%26+networks.;Customizing+desktops%2C+firmware+%26+UI."
+          src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3400&pause=800&color=7AA2F7&center=true&vCenter=true&width=540&lines=Co-piloting+builds+%26+automation+with+AI+agents.;Shipping+code+faster+with+autonomous+AI+workflows.;Delegated+debugging%2C+scripting+%26+system+tinkering."
           alt="Typing tagline"
         />
         <br /><br />
@@ -30,26 +30,6 @@
       </td>
     </tr>
   </table>
-</div>
-
-<br />
-
-<div align="center">
-  <h2 id="ai-workflow">🤖 AI-Augmented Workflow</h2>
-  <p>
-    I integrate AI agents into my daily development and automation workflow — from writing and reviewing code to scripting, modding, and shipping projects. Every line is verified against the repo before it ships.
-  </p>
-  <div align="center">
-    <img
-      src="https://img.shields.io/badge/Workflow-AI%20Augmented-7aa2f7?style=for-the-badge&labelColor=1a1b26&color=7aa2f7"
-    />
-    <img
-      src="https://img.shields.io/badge/Method-Verified%20Before%20Ship-bb9af7?style=for-the-badge&labelColor=1a1b26&color=bb9af7"
-    />
-    <img
-      src="https://img.shields.io/badge/Scope-Dev%20%7C%20Automation%20%7C%20Modding-f7768e?style=for-the-badge&labelColor=1a1b26&color=f7768e"
-    />
-  </div>
 </div>
 
 <br />
