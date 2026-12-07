@@ -1,16 +1,3 @@
-### Key Fixes Made
-
-* **Broken URL Encoding (`%EggY0lk`):** Fixed `%E3%83%BB%EggY0lk%E3%83%BB` in the side-column card, which broke URL percent-encoding and rendered an invalid URL.
-* **Repetitive Footer Dividers:** Replaced the three stacked `capsule-render` footer waves in the middle of the page with clean visual spacing, keeping a single cohesive header wave and bottom footer wave.
-* **Invalid `<p>` Wrapping `<table>`:** Switched `<p align="center"><table>` (invalid HTML that breaks Markdown parsers) to `<div align="center">`.
-* **Shields.io Logo & Hyphen Bugs:** Replaced invalid `logo=anime` with `logo=anilist`, and fixed unescaped hyphens in `persona-3--reload` (which caused Shields.io to misparse badge segments).
-* **Stats Privacy & Visuals:** Set `count_private=false` to keep stats strictly aligned with public activity, added `hide_border=true` on the stats cards so they blend seamlessly with the `1px` custom Tokyo Night border, and replaced the redundant left-side `capsule-render` box with a clean terminal-style `whoami` block (or a spot where you can drop an anime GIF).
-
----
-
-### Improved `README.md`
-
-```markdown
 <div align="center">
   <a href="https://github.com/EggY0lk">
     <img
@@ -240,5 +227,3 @@
     width="100%"
   />
 </div>
-
-```
