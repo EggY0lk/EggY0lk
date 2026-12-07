@@ -65,50 +65,32 @@
   <br />
   <table>
     <tr>
-      <td align="center" width="33%">
-        <a href="https://github.com/EggY0lk/adb-toolbox">
+      <td align="left" width="33%">
+        <h3><a href="https://github.com/EggY0lk/adb-toolbox">adb-toolbox</a></h3>
+        <p>Local ADB hub — Wi‑Fi Manager + Ookla Speedtest Lab</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=adb-toolbox&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="adb-toolbox pin"
+            src="https://img.shields.io/badge/python%20%7C%20tailwind%20%7C%20adb-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>Local ADB hub — Wi‑Fi Manager + Ookla Speedtest Lab</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/python%20%7C%20tailwind%20%7C%20adb-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/EggY0lk/ookla-adb-speedtest">
+      <td align="left" width="33%">
+        <h3><a href="https://github.com/EggY0lk/ookla-adb-speedtest">ookla-adb-speedtest</a></h3>
+        <p>FastAPI Speedtest dashboard over ADB with SQLite history</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=ookla-adb-speedtest&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="ookla-adb-speedtest pin"
+            src="https://img.shields.io/badge/fastapi%20%7C%20sqlite%20%7C%20adb-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>FastAPI Speedtest dashboard over ADB with SQLite history</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/fastapi%20%7C%20sqlite%20%7C%20adb-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/EggY0lk/adb-wifi-manager">
+      <td align="left" width="33%">
+        <h3><a href="https://github.com/EggY0lk/adb-wifi-manager">adb-wifi-manager</a></h3>
+        <p>Node.js SPA for ADB pairing, Wi‑Fi scan &amp; BSSID connect</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=adb-wifi-manager&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="adb-wifi-manager pin"
+            src="https://img.shields.io/badge/nodejs%20%7C%20javascript%20%7C%20wifi-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>Node.js SPA for ADB pairing, Wi‑Fi scan &amp; BSSID connect</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/nodejs%20%7C%20javascript%20%7C%20wifi-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
     </tr>
   </table>
@@ -119,35 +101,23 @@
   <br />
   <table>
     <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/EggY0lk/kdeconnect-android">
+      <td align="left" width="50%">
+        <h3><a href="https://github.com/EggY0lk/kdeconnect-android">kdeconnect-android</a></h3>
+        <p>KDE Connect fork — scoped‑storage file receive fixes</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=kdeconnect-android&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="kdeconnect-android pin"
+            src="https://img.shields.io/badge/kotlin%20%7C%20android%20%7C%20kde--connect-bb9af7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>KDE Connect fork — scoped‑storage file receive fixes</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/kotlin%20%7C%20android%20%7C%20kde--connect-bb9af7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/EggY0lk/android-folder-pruner">
+      <td align="left" width="50%">
+        <h3><a href="https://github.com/EggY0lk/android-folder-pruner">android-folder-pruner</a></h3>
+        <p>Jetpack Compose duplicate &amp; older‑version file pruner</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=android-folder-pruner&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="android-folder-pruner pin"
+            src="https://img.shields.io/badge/kotlin%20%7C%20jetpack--compose-bb9af7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>Jetpack Compose duplicate &amp; older‑version file pruner</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/kotlin%20%7C%20jetpack--compose-bb9af7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
     </tr>
   </table>
@@ -158,20 +128,14 @@
   <br />
   <table>
     <tr>
-      <td align="center">
-        <a href="https://github.com/EggY0lk/p3r-extended-outfits-yukari">
+      <td align="left">
+        <h3><a href="https://github.com/EggY0lk/p3r-extended-outfits-yukari">p3r-extended-outfits-yukari</a></h3>
+        <p>Costume Framework config overlay for Yukari (P3R Episode Aigis)</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=p3r-extended-outfits-yukari&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="p3r-extended-outfits-yukari pin"
+            src="https://img.shields.io/badge/persona%203%20reload%20%7C%20reloaded--ii%20%7C%20yaml-f7768e?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>Costume Framework config overlay for Yukari (P3R Episode Aigis)</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/persona%203%20reload%20%7C%20reloaded--ii%20%7C%20yaml-f7768e?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
     </tr>
   </table>
@@ -182,20 +146,14 @@
   <br />
   <table>
     <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/EggY0lk/kde-connect-sendto">
+      <td align="left" width="50%">
+        <h3><a href="https://github.com/EggY0lk/kde-connect-sendto">kde-connect-sendto</a></h3>
+        <p>PowerShell right‑click “Send to Your Phone” via KDE Connect</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=kde-connect-sendto&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="kde-connect-sendto pin"
+            src="https://img.shields.io/badge/powershell%20%7C%20windows%20%7C%20kde--connect-9ece6a?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>PowerShell right‑click “Send to Your Phone” via KDE Connect</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/powershell%20%7C%20windows%20%7C%20kde--connect-9ece6a?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
     </tr>
   </table>
@@ -206,20 +164,14 @@
   <br />
   <table>
     <tr>
-      <td align="center">
-        <a href="https://github.com/EggY0lk/taiga">
+      <td align="left">
+        <h3><a href="https://github.com/EggY0lk/taiga">taiga</a></h3>
+        <p>C++/Qt Taiga fork — Kitsu sync fixes</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=taiga&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="taiga pin"
+            src="https://img.shields.io/badge/c%2B%2B%20%7C%20qt%20%7C%20anime%20%7C%20kitsu-7dcfff?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>C++/Qt Taiga fork — Kitsu sync fixes</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/c%2B%2B%20%7C%20qt%20%7C%20anime%20%7C%20kitsu-7dcfff?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
     </tr>
   </table>
@@ -230,50 +182,32 @@
   <br />
   <table>
     <tr>
-      <td align="center" width="33%">
-        <a href="https://github.com/EggY0lk/qmk_firmware">
+      <td align="left" width="33%">
+        <h3><a href="https://github.com/EggY0lk/qmk_firmware">qmk_firmware</a></h3>
+        <p>QMK keyboard firmware fork</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=qmk_firmware&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="qmk_firmware pin"
+            src="https://img.shields.io/badge/c%20%7C%20embedded%20%7C%20qmk-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>QMK keyboard firmware fork</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/c%20%7C%20embedded%20%7C%20qmk-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/EggY0lk/spicetify-themes">
+      <td align="left" width="33%">
+        <h3><a href="https://github.com/EggY0lk/spicetify-themes">spicetify-themes</a></h3>
+        <p>Spotify theme collection fork</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=spicetify-themes&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="spicetify-themes pin"
+            src="https://img.shields.io/badge/css%20%7C%20spotify%20%7C%20themes-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>Spotify theme collection fork</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/css%20%7C%20spotify%20%7C%20themes-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/EggY0lk/hello-world">
+      <td align="left" width="33%">
+        <h3><a href="https://github.com/EggY0lk/hello-world">hello-world</a></h3>
+        <p>First repo — “Hello world.”</p>
+        <div align="left">
           <img
-            src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=hello-world&theme=tokyonight&bg_color=1a1b26&title_color=c0caf5&text_color=7aa2f7&border_color=f7768e&show_owner=true"
-            width="100%"
-            alt="hello-world pin"
+            src="https://img.shields.io/badge/sandbox%20%7C%20git-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
-        </a>
-        <br />
-        <sub>First repo — “Hello world.”</sub>
-        <br />
-        <img
-          src="https://img.shields.io/badge/sandbox%20%7C%20git-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-        />
+        </div>
       </td>
     </tr>
   </table>
