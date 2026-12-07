@@ -43,10 +43,6 @@ Categorized directory of my public projects. Browse by category below. Each repo
     ·  Topics: `c`, `embedded`, `hardware`, `keyboard-firmware`, `reference`
 - **[spicetify-themes](https://github.com/EggY0lk/spicetify-themes)** — A community-driven collection of themes for customizing Spotify through Spicetify (https://github.com/khanhas/spicetify-cli)
     ·  Topics: `css`, `customization`, `reference`, `spotify`, `themes`
-- **[kiyobot](https://github.com/EggY0lk/kiyobot)** — Kiyohime and shi
-    ·  Topics: `archived`, `automation`, `discord-bot`, `learning`, `python`
-- **[RedBot](https://github.com/EggY0lk/RedBot)** — A Discord bot made for fun.
-    ·  Topics: `archived`, `automation`, `discord-bot`, `java`, `learning`
 - **[hello-world](https://github.com/EggY0lk/hello-world)** — Hello world.
     ·  Topics: `archived`, `learning`
 
