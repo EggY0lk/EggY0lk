@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://github.com/EggY0lk">
     <img
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=240&section=header&text=EggY0lk&fontSize=72&fontColor=c0caf5&animation=twinkling&fontAlignY=38&desc=Developer%20%E2%80%A2%20Modder%20%E2%80%A2%20Automation%20Tinkerer&descAlignY=62&descSize=18"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=220&section=header&text=EggY0lk&fontSize=72&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Game%20Modder%20%E2%80%A2%20Automation%20Tinkerer&descAlignY=62&descSize=18"
       width="100%"
     />
   </a>
@@ -10,23 +10,25 @@
 <div align="center">
   <table>
     <tr>
-      <td width="42%" align="center">
-        <!-- Swap this image URL for any square/portrait anime GIF you like -->
+      <td width="40%" align="center">
+        <!-- Tip: Replace this src with any direct .gif/.png link (e.g., uploaded to a GitHub issue/repo) -->
         <img
-          src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=4000&pause=1000&color=BB9AF7&center=true&vCenter=true&multiline=true&width=320&height=180&lines=%E3%80%8C+EggY0lk+%E3%80%8D;%2F%2F+Tokyo+Night+Setup;%2F%2F+Telecom+%26+Dev;%2F%2F+Game+Modding"
-          alt="Profile Card"
+          src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"
+          width="280"
+          alt="Coding Anime Aesthetic"
         />
       </td>
-      <td width="58%" align="center">
+      <td width="60%" align="center">
         <img
-          src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=520&lines=Building+apps%2C+game+mods+%26+scripts.;Automating+Android+ADB+%26+networks.;Self-hosting+the+stack+locally."
+          src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=480&lines=Building+apps%2C+game+mods+%26+CLI+tools.;Automating+Android+ADB+%26+networks.;Customizing+desktops%2C+firmware+%26+UI."
+          alt="Typing Tagline"
         />
         <br /><br />
-        <img src="https://img.shields.io/badge/OS-Windows_11-1a1b26?style=for-the-badge&logo=windows&logoColor=7aa2f7&labelColor=1a1b26&color=7aa2f7" />
+        <img src="https://img.shields.io/badge/OS-Windows_11-1a1b26?style=for-the-badge&logo=windows11&logoColor=7aa2f7&labelColor=1a1b26&color=7aa2f7" />
         <img src="https://img.shields.io/badge/Lang-Python_%7C_Kotlin_%7C_JS_%7C_C%2B%2B-1a1b26?style=for-the-badge&logo=python&logoColor=bb9af7&labelColor=1a1b26&color=bb9af7" />
         <br />
-        <img src="https://img.shields.io/badge/Focus-Android_%7C_Web_%7C_Mods-1a1b26?style=for-the-badge&logo=android&logoColor=9ece6a&labelColor=1a1b26&color=9ece6a" />
-        <img src="https://img.shields.io/badge/Vibe-Cyberpunk_Weeb-1a1b26?style=for-the-badge&logo=anilist&logoColor=f7768e&labelColor=1a1b26&color=f7768e" />
+        <img src="https://img.shields.io/badge/Focus-Android_%7C_Web_%7C_Game_Mods-1a1b26?style=for-the-badge&logo=android&logoColor=9ece6a&labelColor=1a1b26&color=9ece6a" />
+        <img src="https://img.shields.io/badge/Vibe-Cyberpunk_Weeb-1a1b26?style=for-the-badge&logo=myanimelist&logoColor=f7768e&labelColor=1a1b26&color=f7768e" />
       </td>
     </tr>
   </table>
@@ -37,16 +39,24 @@
 <div align="center">
   <img
     height="175em"
-    src="https://github-readme-stats.vercel.app/api?username=EggY0lk&show_icons=true&count_private=false&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&hide=issues,prs"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=EggY0lk&theme=tokyonight&background=1a1b26&stroke=f7768e&ring=bb9af7&fire=f7768e&currStreakNum=c0caf5&currStreakLabel=7aa2f7&sideNums=bb9af7&sideLabels=bb9af7&dates=7aa2f7"
+    alt="GitHub Streak"
   />
   <img
     height="175em"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=EggY0lk&theme=tokyonight&background=1a1b26&stroke=f7768e&ring=bb9af7&fire=f7768e&currStreakNum=c0caf5&currStreakLabel=7aa2f7&sideNums=bb9af7&sideLabels=7aa2f7&dates=7aa2f7"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EggY0lk&theme=tokyonight"
+    alt="GitHub Stats"
   />
   <br />
   <img
-    height="165em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=EggY0lk&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&layout=compact&hide=html"
+    height="175em"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EggY0lk&theme=tokyonight"
+    alt="Repos Per Language"
+  />
+  <img
+    height="175em"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EggY0lk&theme=tokyonight"
+    alt="Most Commit Language"
   />
 </div>
 
@@ -64,7 +74,7 @@
     <tr>
       <td align="center" width="33%">
         <a href="https://github.com/EggY0lk/adb-toolbox">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=adb-toolbox&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/adb-toolbox.svg?fullname=" />
         </a>
         <br />
         <sub>Local ADB hub — Wi‑Fi Manager + Ookla Speedtest Lab</sub>
@@ -73,7 +83,7 @@
       </td>
       <td align="center" width="33%">
         <a href="https://github.com/EggY0lk/ookla-adb-speedtest">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=ookla-adb-speedtest&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/ookla-adb-speedtest.svg?fullname=" />
         </a>
         <br />
         <sub>FastAPI Speedtest dashboard over ADB with SQLite history</sub>
@@ -82,7 +92,7 @@
       </td>
       <td align="center" width="33%">
         <a href="https://github.com/EggY0lk/adb-wifi-manager">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=adb-wifi-manager&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/adb-wifi-manager.svg?fullname=" />
         </a>
         <br />
         <sub>Node.js SPA for ADB pairing, Wi‑Fi scan &amp; BSSID connect</sub>
@@ -100,7 +110,7 @@
     <tr>
       <td align="center" width="50%">
         <a href="https://github.com/EggY0lk/kdeconnect-android">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=kdeconnect-android&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/kdeconnect-android.svg?fullname=" />
         </a>
         <br />
         <sub>KDE Connect fork — scoped‑storage file receive fixes</sub>
@@ -109,7 +119,7 @@
       </td>
       <td align="center" width="50%">
         <a href="https://github.com/EggY0lk/android-folder-pruner">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=android-folder-pruner&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/android-folder-pruner.svg?fullname=" />
         </a>
         <br />
         <sub>Jetpack Compose duplicate &amp; older‑version file pruner</sub>
@@ -127,7 +137,7 @@
     <tr>
       <td align="center">
         <a href="https://github.com/EggY0lk/p3r-extended-outfits-yukari">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=p3r-extended-outfits-yukari&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/p3r-extended-outfits-yukari.svg?fullname=" />
         </a>
         <br />
         <sub>Costume Framework config overlay for Yukari (P3R Episode Aigis)</sub>
@@ -145,7 +155,7 @@
     <tr>
       <td align="center" width="50%">
         <a href="https://github.com/EggY0lk/TPLINK-ATP-SCRIPT">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=TPLINK-ATP-SCRIPT&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/TPLINK-ATP-SCRIPT.svg?fullname=" />
         </a>
         <br />
         <sub>Python Playwright + Flask TP‑Link router ATP testing</sub>
@@ -154,7 +164,7 @@
       </td>
       <td align="center" width="50%">
         <a href="https://github.com/EggY0lk/kde-connect-sendto">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=kde-connect-sendto&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/kde-connect-sendto.svg?fullname=" />
         </a>
         <br />
         <sub>PowerShell right‑click "Send to Your Phone" via KDE Connect</sub>
@@ -172,7 +182,7 @@
     <tr>
       <td align="center">
         <a href="https://github.com/EggY0lk/taiga">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=taiga&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/taiga.svg?fullname=" />
         </a>
         <br />
         <sub>C++/Qt Taiga fork — Kitsu sync fixes</sub>
@@ -190,7 +200,7 @@
     <tr>
       <td align="center" width="33%">
         <a href="https://github.com/EggY0lk/qmk_firmware">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=qmk_firmware&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/qmk_firmware.svg?fullname=" />
         </a>
         <br />
         <sub>QMK keyboard firmware fork</sub>
@@ -199,7 +209,7 @@
       </td>
       <td align="center" width="33%">
         <a href="https://github.com/EggY0lk/spicetify-themes">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=spicetify-themes&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/spicetify-themes.svg?fullname=" />
         </a>
         <br />
         <sub>Spotify theme collection fork</sub>
@@ -208,7 +218,7 @@
       </td>
       <td align="center" width="33%">
         <a href="https://github.com/EggY0lk/hello-world">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=EggY0lk&repo=hello-world&theme=tokyonight&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&show_owner=true" />
+          <img src="https://gh-card.dev/repos/EggY0lk/hello-world.svg?fullname=" />
         </a>
         <br />
         <sub>First repo — "Hello world."</sub>
