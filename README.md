@@ -35,6 +35,26 @@
 <br />
 
 <div align="center">
+  <h2 id="ai-workflow">🤖 AI-Augmented Workflow</h2>
+  <p>
+    I integrate AI agents into my daily development and automation workflow — from writing and reviewing code to scripting, modding, and shipping projects. Every line is verified against the repo before it ships.
+  </p>
+  <div align="center">
+    <img
+      src="https://img.shields.io/badge/Workflow-AI%20Augmented-7aa2f7?style=for-the-badge&labelColor=1a1b26&color=7aa2f7"
+    />
+    <img
+      src="https://img.shields.io/badge/Method-Verified%20Before%20Ship-bb9af7?style=for-the-badge&labelColor=1a1b26&color=bb9af7"
+    />
+    <img
+      src="https://img.shields.io/badge/Scope-Dev%20%7C%20Automation%20%7C%20Modding-f7768e?style=for-the-badge&labelColor=1a1b26&color=f7768e"
+    />
+  </div>
+</div>
+
+<br />
+
+<div align="center">
   <img
     height="175em"
     src="https://github-readme-streak-stats.herokuapp.com/?user=EggY0lk&theme=tokyonight&background=1a1b26&stroke=f7768e&ring=bb9af7&fire=f7768e&currStreakNum=c0caf5&currStreakLabel=7aa2f7&sideNums=bb9af7&sideLabels=bb9af7&dates=7aa2f7"
