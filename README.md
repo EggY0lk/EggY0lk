@@ -27,8 +27,6 @@ Categorized directory of my public projects. Browse by category below. Each repo
 
 ## Scripts & Automation
 
-- **[google-trial-tool](https://github.com/EggY0lk/google-trial-tool)** — Frida-based script to discover and activate hidden $0 Google One trial offers via BillingClient injection in MuMu.
-    ·  Topics: `adb`, `android`, `automation`, `frida`, `javascript`
 - **[TPLINK-ATP-SCRIPT](https://github.com/EggY0lk/TPLINK-ATP-SCRIPT)** — Python Playwright + Flask web UI for automated TP-Link router ATP (functional, connectivity, throughput) testing.
     ·  Topics: `automation`, `docker`, `flask`, `playwright`, `python`, `router-testing`
 - **[kde-connect-sendto](https://github.com/EggY0lk/kde-connect-sendto)** — PowerShell script adding a right-click 'Send to Your Phone' entry to Windows Explorer that shares files via KDE Connect.
