@@ -10,7 +10,7 @@
       </td>
       <td width="58%" align="center">
         <img
-          src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3400&pause=800&color=7AA2F7&center=true&vCenter=true&width=540&lines=Co-piloting+builds+%26+automation+with+AI+agents.;Shipping+code+faster+with+autonomous+AI+workflows.;Delegated+debugging%2C+scripting+%26+system+tinkering."
+          src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3400&pause=800&color=7AA2F7&center=true&vCenter=true&width=430&lines=Co-piloting+builds+with+AI+agents.;Shipping+faster+via+autonomous+workflows.;Debugging%2C+scripting+%26+system+tinkering."
           alt="Typing tagline"
         />
         <br /><br />
@@ -42,13 +42,13 @@
   />
   <img
     height="175em"
-    src="https://github-readme-stats.vercel.app/api?username=EggY0lk&show_icons=true&count_private=true&theme=tokyonight&bg_color=1a1b26&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&hide=issues,prs"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EggY0lk&theme=tokyonight"
     alt="GitHub Stats"
   />
   <br />
   <img
     height="175em"
-    src="https://github-readme-stats.vercel.app/api/top-languages/?username=EggY0lk&theme=tokyonight&bg_color=1a1b26&text_color=c0caf5&icon_color=bb9af7&border_color=f7768e&layout=compact&hide=html"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EggY0lk&theme=tokyonight"
     alt="Top Languages"
   />
 </div>
