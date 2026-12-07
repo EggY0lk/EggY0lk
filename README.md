@@ -3,9 +3,9 @@
     <tr>
       <td width="42%" align="center">
         <img
-          src="https://capsule-render.vercel.app/api?type=waving&color=bb9af7&height=320&section=body&text=%E3%83%BB%EggY0lk%E3%83%BB&fontSize=46&fontColor=c0caf5&animation=twinkling&fontAlignY=42"
+          src="https://media1.tenor.com/m/76bZ4s0I15cAAAAC/hu-tao-genshin-impact.gif"
           width="260"
-          alt="Anime avatar"
+          alt="Hu Tao Genshin Impact"
         />
       </td>
       <td width="58%" align="center">
