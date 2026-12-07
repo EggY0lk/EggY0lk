@@ -1,13 +1,4 @@
 <div align="center">
-  <a href="https://github.com/EggY0lk">
-    <img
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=230&section=header&text=EggY0lk&fontSize=72&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Developer%E2%80%A2Game%20Modder%E2%80%A2Automation%20Tinkerer&descAlignY=62&descSize=18"
-      width="100%"
-    />
-  </a>
-</div>
-
-<div align="center">
   <table>
     <tr>
       <td width="42%" align="center">
