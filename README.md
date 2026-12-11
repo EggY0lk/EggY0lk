@@ -233,13 +233,8 @@
 
 <br />
 
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b26&height=100&section=footer"
-    width="100%"
-  />
-</div>
+<hr style="border: 0; height: 1px; background: linear-gradient(90deg, #bb9af7 0%, #7aa2f7 50%, #1a1b26 100%);" />
 
 <div align="center">
-  <sub>Built with Tokyo Night dark‑neon • capsule‑render waves • readme‑typing‑svg • github‑readme‑stats • shields.io</sub>
+  <sub>Built with Tokyo Night dark‑neon • readme‑typing‑svg • github‑readme‑stats • shields.io</sub>
 </div>
