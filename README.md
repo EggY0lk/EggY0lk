@@ -178,6 +178,24 @@
 </details>
 
 <details>
+  <summary><b>🪟 Windows Tools</b></summary>
+  <br />
+  <table>
+    <tr>
+      <td align="left">
+        <h3><a href="https://github.com/EggY0lk/RTSS-Profile-Adder">RTSS-Profile-Adder</a></h3>
+        <p>Python/tkinter utility to add running programs to RTSS profiles with FPS limits &amp; OSD</p>
+        <div align="left">
+          <img
+            src="https://img.shields.io/badge/python%20%7C%20tkinter%20%7C%20rtss-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+          />
+        </div>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<details>
   <summary><b>📚 Reference &amp; Upstream Forks</b></summary>
   <br />
   <table>
