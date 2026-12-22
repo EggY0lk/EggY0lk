@@ -110,6 +110,15 @@
           />
         </div>
       </td>
+      <td align="left" width="50%">
+        <h3><a href="https://github.com/EggY0lk/morphe-patches-ytm-connect">morphe-patches-ytm-connect</a></h3>
+        <p>YouTube Music Connect patches — Spotify Connect‑style playback, queue &amp; volume sync with Pear Desktop on your LAN</p>
+        <div align="left">
+          <img
+            src="https://img.shields.io/badge/android%20%7C%20morphe%20%7C%20patches-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+          />
+        </div>
+      </td>
     </tr>
   </table>
 </details>
