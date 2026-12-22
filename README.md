@@ -120,6 +120,17 @@
         </div>
       </td>
     </tr>
+    <tr>
+      <td align="left" width="50%">
+        <h3><a href="https://github.com/EggY0lk/android-folder-pruner">android-folder-pruner</a></h3>
+        <p>Jetpack Compose duplicate &amp; older‑version file pruner</p>
+        <div align="left">
+          <img
+            src="https://img.shields.io/badge/kotlin%20%7C%20jetpack--compose%20%7C%20material3-bb9af7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+          />
+        </div>
+      </td>
+    </tr>
   </table>
 </details>
 
@@ -134,15 +145,6 @@
         <div align="left">
           <img
             src="https://img.shields.io/badge/python%20%7C%20tkinter%20%7C%20cisco-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
-          />
-        </div>
-      </td>
-      <td align="left" width="50%">
-        <h3><a href="https://github.com/EggY0lk/android-folder-pruner">android-folder-pruner</a></h3>
-        <p>Jetpack Compose duplicate &amp; older‑version file pruner</p>
-        <div align="left">
-          <img
-            src="https://img.shields.io/badge/kotlin%20%7C%20jetpack--compose%20%7C%20material3-bb9af7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
           />
         </div>
       </td>
