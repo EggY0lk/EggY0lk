@@ -1,30 +1,26 @@
-<div align="center">
-  <table>
-    <tr>
-      <td width="42%" align="center">
-        <img src="https://media1.tenor.com/m/76bZ4s0I15cAAAAC/hu-tao-genshin-impact.gif" width="260" alt="Hu Tao Genshin Impact" />
-      </td>
-      <td width="58%" align="center">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3400&pause=800&color=7AA2F7&center=true&vCenter=true&width=430&lines=Co-piloting+builds+with+AI+agents.;Shipping+faster+via+autonomous+workflows.;Debugging%2C+scripting+%26+system+tinkering." alt="Typing tagline" />
-        <br /><br />
-        <img src="https://img.shields.io/badge/OS-Windows_11-1a1b26?style=for-the-badge&logo=windows11&logoColor=7aa2f7&labelColor=1a1b26&color=334468" alt="OS" />
-        <img src="https://img.shields.io/badge/Lang-Python_%7C_Kotlin_%7C_JS_%7C_C%2B%2B-1a1b26?style=for-the-badge&logo=python&logoColor=bb9af7&labelColor=1a1b26&color=4f4168" alt="Languages" />
-        <br />
-        <img src="https://img.shields.io/badge/Focus-Networking_%7C_Android_%7C_Web_%7C_Mods-1a1b26?style=for-the-badge&logo=android&logoColor=9ece6a&labelColor=1a1b26&color=3c4e28" alt="Focus" />
-        <img src="https://img.shields.io/badge/Vibe-Cyberpunk_Weeb-1a1b26?style=for-the-badge&logo=myanimelist&logoColor=f7768e&labelColor=1a1b26&color=68323c" alt="Vibe" />
-      </td>
-    </tr>
-  </table>
-</div>
+<table width="100%">
+  <tr>
+    <td width="35%" align="center"><img width="220" src="https://media1.tenor.com/m/76bZ4s0I15cAAAAC/hu-tao-genshin-impact.gif" alt="Hu Tao Genshin Impact" /></td>
+    <td width="65%" align="center">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3400&pause=800&color=7AA2F7&center=true&vCenter=true&width=430&lines=Co-piloting+builds+with+AI+agents.;Shipping+faster+via+autonomous+workflows.;Debugging%2C+scripting+%26+system+tinkering." alt="Typing tagline" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/OS-Windows_11-1a1b26?style=for-the-badge&logo=windows11&logoColor=7aa2f7&labelColor=1a1b26&color=334468" alt="OS" /><br />
+      <img src="https://img.shields.io/badge/Lang-Python_%7C_Kotlin_%7C_JS_%7C_C%2B%2B-1a1b26?style=for-the-badge&logo=python&logoColor=bb9af7&labelColor=1a1b26&color=4f4168" alt="Languages" /><br />
+      <img src="https://img.shields.io/badge/Focus-Networking_%7C_Android_%7C_Web_%7C_Mods-1a1b26?style=for-the-badge&logo=android&logoColor=9ece6a&labelColor=1a1b26&color=3c4e28" alt="Focus" /><br />
+      <img src="https://img.shields.io/badge/Vibe-Cyberpunk_Weeb-1a1b26?style=for-the-badge&logo=myanimelist&logoColor=f7768e&labelColor=1a1b26&color=68323c" alt="Vibe" />
+    </td>
+  </tr>
+</table>
 
-<br />
-
-<div align="center">
-  <img height="175em" src="https://streak-stats.demolab.com/?user=EggY0lk&theme=tokyonight&background=1a1b26&stroke=f7768e&ring=bb9af7&fire=f7768e&currStreakNum=c0caf5&currStreakLabel=7aa2f7&sideNums=bb9af7&sideLabels=bb9af7&dates=7aa2f7" alt="GitHub Streak" />
-  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EggY0lk&theme=tokyonight" alt="GitHub Stats" />
-  <br />
-  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EggY0lk&theme=tokyonight" alt="Top Languages" />
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EggY0lk&theme=tokyonight" alt="GitHub Stats" /></td>
+    <td width="50%" align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EggY0lk&theme=tokyonight" alt="Top Languages" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img width="70%" src="https://streak-stats.demolab.com/?user=EggY0lk&theme=tokyonight&background=1a1b26&stroke=f7768e&ring=bb9af7&fire=f7768e&currStreakNum=c0caf5&currStreakLabel=7aa2f7&sideNums=bb9af7&sideLabels=bb9af7&dates=7aa2f7" alt="GitHub Streak" /></td>
+  </tr>
+</table>
 
 ---
 
