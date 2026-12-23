@@ -148,6 +148,15 @@
           />
         </div>
       </td>
+      <td align="left" width="50%">
+        <h3><a href="https://github.com/EggY0lk/genieacs-lab">genieacs-lab</a></h3>
+        <p>Standalone GenieACS (TR-069 / CWMP) lab provisioned over ADB</p>
+        <div align="left">
+          <img
+            src="https://img.shields.io/badge/fastapi%20%7C%20genieacs%20%7C%20tr-069-009688?style=flat-square&labelColor=1a1b26&color=009688"
+          />
+        </div>
+      </td>
     </tr>
   </table>
 </details>
