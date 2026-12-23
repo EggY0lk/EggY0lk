@@ -15,17 +15,17 @@
         />
         <br /><br />
         <img
-          src="https://img.shields.io/badge/OS-Windows_11-1a1b26?style=for-the-badge&logo=windows11&logoColor=7aa2f7&labelColor=1a1b26&color=7aa2f7"
+          src="https://img.shields.io/badge/OS-Windows_11-1a1b26?style=for-the-badge&logo=windows11&logoColor=7aa2f7&labelColor=1a1b26&color=334468"
         />
         <img
-          src="https://img.shields.io/badge/Lang-Python_%7C_Kotlin_%7C_JS_%7C_C%2B%2B-1a1b26?style=for-the-badge&logo=python&logoColor=bb9af7&labelColor=1a1b26&color=bb9af7"
+          src="https://img.shields.io/badge/Lang-Python_%7C_Kotlin_%7C_JS_%7C_C%2B%2B-1a1b26?style=for-the-badge&logo=python&logoColor=bb9af7&labelColor=1a1b26&color=4f4168"
         />
         <br />
         <img
-          src="https://img.shields.io/badge/Focus-Android_%7C_Web_%7C_Game_Mods-1a1b26?style=for-the-badge&logo=android&logoColor=9ece6a&labelColor=1a1b26&color=9ece6a"
+          src="https://img.shields.io/badge/Focus-Android_%7C_Web_%7C_Game_Mods-1a1b26?style=for-the-badge&logo=android&logoColor=9ece6a&labelColor=1a1b26&color=3c4e28"
         />
         <img
-          src="https://img.shields.io/badge/Vibe-Cyberpunk_Weeb-1a1b26?style=for-the-badge&logo=myanimelist&logoColor=f7768e&labelColor=1a1b26&color=f7768e"
+          src="https://img.shields.io/badge/Vibe-Cyberpunk_Weeb-1a1b26?style=for-the-badge&logo=myanimelist&logoColor=f7768e&labelColor=1a1b26&color=68323c"
         />
       </td>
     </tr>
@@ -70,7 +70,7 @@
         <p>Local ADB hub — Wi‑Fi Manager + Ookla Speedtest Lab</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/python%20%7C%20tailwind%20%7C%20adb-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/python%20%7C%20tailwind%20%7C%20adb-334468?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -79,7 +79,7 @@
         <p>FastAPI Speedtest dashboard over ADB with SQLite history</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/fastapi%20%7C%20sqlite%20%7C%20adb-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/fastapi%20%7C%20sqlite%20%7C%20adb-334468?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -88,7 +88,7 @@
         <p>Node.js SPA for ADB pairing, Wi‑Fi scan &amp; BSSID connect</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/nodejs%20%7C%20javascript%20%7C%20wifi-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/nodejs%20%7C%20javascript%20%7C%20wifi-334468?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -106,7 +106,7 @@
         <p>KDE Connect fork — scoped‑storage file receive fixes</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/kotlin%20%7C%20android%20%7C%20kde--connect-bb9af7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/kotlin%20%7C%20android%20%7C%20kde--connect-4f4168?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -115,7 +115,7 @@
         <p>YouTube Music Connect patches — Spotify Connect‑style playback, queue &amp; volume sync with Pear Desktop on your LAN</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/android%20%7C%20morphe%20%7C%20patches-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/android%20%7C%20morphe%20%7C%20patches-334468?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -126,7 +126,7 @@
         <p>Jetpack Compose duplicate &amp; older‑version file pruner</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/kotlin%20%7C%20jetpack--compose%20%7C%20material3-bb9af7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/kotlin%20%7C%20jetpack--compose%20%7C%20material3-4f4168?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -144,7 +144,7 @@
         <p>CCNA-level Cisco IOS command generator from network topology</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/python%20%7C%20tkinter%20%7C%20cisco-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/python%20%7C%20tkinter%20%7C%20cisco-334468?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -153,7 +153,7 @@
         <p>Standalone GenieACS (TR-069 / CWMP) lab provisioned over ADB</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/fastapi%20%7C%20genieacs%20%7C%20tr-069-009688?style=flat-square&labelColor=1a1b26&color=009688"
+            src="https://img.shields.io/badge/fastapi%20%7C%20genieacs%20%7C%20tr-069-003f39?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -171,7 +171,7 @@
         <p>Costume Framework config overlay for Yukari (P3R Episode Aigis)</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/persona%203%20reload%20%7C%20reloaded--ii%20%7C%20yaml-f7768e?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/persona%203%20reload%20%7C%20reloaded--ii%20%7C%20yaml-68323c?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -189,7 +189,7 @@
         <p>PowerShell right‑click “Send to Your Phone” via KDE Connect</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/powershell%20%7C%20windows%20%7C%20kde--connect-9ece6a?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/powershell%20%7C%20windows%20%7C%20kde--connect-3c4e28?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -207,7 +207,7 @@
         <p>C++/Qt Taiga fork — Kitsu sync fixes</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/c%2B%2B%20%7C%20qt%20%7C%20anime%20%7C%20kitsu-7dcfff?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/c%2B%2B%20%7C%20qt%20%7C%20anime%20%7C%20kitsu-2d4b5c?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -225,7 +225,7 @@
         <p>Python/tkinter utility to add running programs to RTSS profiles with FPS limits &amp; OSD</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/python%20%7C%20tkinter%20%7C%20rtss-7aa2f7?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/python%20%7C%20tkinter%20%7C%20rtss-334468?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -243,7 +243,7 @@
         <p>QMK keyboard firmware fork</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/c%20%7C%20embedded%20%7C%20qmk-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/c%20%7C%20embedded%20%7C%20qmk-554228?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -252,7 +252,7 @@
         <p>Spotify theme collection fork</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/css%20%7C%20spotify%20%7C%20themes-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/css%20%7C%20spotify%20%7C%20themes-554228?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
@@ -261,7 +261,7 @@
         <p>First repo — “Hello world.”</p>
         <div align="left">
           <img
-            src="https://img.shields.io/badge/sandbox%20%7C%20git-e0af68?style=flat-square&labelColor=1a1b26&color=7aa2f7"
+            src="https://img.shields.io/badge/sandbox%20%7C%20git-554228?style=flat-square&labelColor=1a1b26"
           />
         </div>
       </td>
