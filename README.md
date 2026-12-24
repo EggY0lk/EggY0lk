@@ -45,6 +45,13 @@
         <img src="https://img.shields.io/badge/fastapi%20%7C%20genieacs%20%7C%20tr--069-003f39?style=flat-square&labelColor=1a1b26" alt="fastapi, genieacs, tr-069" />
       </td>
     </tr>
+    <tr>
+      <td align="left" width="50%">
+        <h3><a href="https://github.com/EggY0lk/find-device-ip">find-device-ip</a></h3>
+        <p>ARP-based LAN host discovery CLI (Python/Scapy) plus a Windows GUI front-end — prototype</p>
+        <img src="https://img.shields.io/badge/python%20%7C%20scapy%20%7C%20npcap-334468?style=flat-square&labelColor=1a1b26" alt="python, scapy, npcap" />
+      </td>
+    </tr>
   </table>
 </details>
 
